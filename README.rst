@@ -7,16 +7,6 @@
  Invenio-SIPStore
 ==================
 
-.. image:: https://img.shields.io/travis/inveniosoftware/invenio-sipstore.svg
-        :target: https://travis-ci.org/inveniosoftware/invenio-sipstore
-
-.. image:: https://img.shields.io/coveralls/inveniosoftware/invenio-sipstore.svg
-        :target: https://coveralls.io/r/inveniosoftware/invenio-sipstore
-
-.. image:: https://img.shields.io/pypi/v/invenio-sipstore.svg
-        :target: https://pypi.org/pypi/invenio-sipstore
-
-
 Submission Information Package store for Invenio.
 
 *This is an experimental developer preview release.*
